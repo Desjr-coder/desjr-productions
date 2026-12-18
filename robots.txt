@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://desjr-coder.github.io/desjr-productions/sitemap.xml

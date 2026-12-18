@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a creative service with Desjr Productions.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Book a Service | Desjr Productions">
+  <meta property="og:description" content="Choose a creative service and send a booking enquiry to Desjr Productions.">
+  <meta property="og:url" content="https://desjr-coder.github.io/desjr-productions/bookings/">
+  <meta property="og:image" content="https://desjr-coder.github.io/desjr-productions/assets/desjr-productions-logo.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Book a Service | Desjr Productions</title>
+  <link rel="canonical" href="https://desjr-coder.github.io/desjr-productions/bookings/">
+  <link rel="icon" href="../assets/desjr-productions-logo.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html"><img src="../assets/desjr-productions-logo.png" alt="Desjr Productions official logo"><span><strong>DESJR</strong><small>PRODUCTIONS</small></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="booking-navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="booking-navigation"><a href="../index.html">Home</a><a href="../index.html#about">About</a><a href="../index.html#services">Services</a><a href="../index.html#work">Our Work</a><a href="index.html" class="nav-cta">Book a Service</a></nav>
+  </header>
+  <main>
+    <section class="booking-hero"><div class="section-kicker">DESJR PRODUCTIONS / BOOKINGS</div><h1>Let's plan your <span style="color:var(--gold)">next project.</span></h1><p>Choose the service you need, tell us a little about your project and send your booking enquiry directly to our team on WhatsApp.</p></section>
+    <section class="booking-layout">
+      <form class="booking-form" id="bookingForm">
+        <h2>Booking enquiry</h2><p class="form-intro">Fields marked * are required. Sending this form opens WhatsApp with your details ready to send.</p>
+        <div class="form-grid">
+          <div class="field"><label for="name">Your full name *</label><input id="name" name="name" required placeholder="Enter your name"></div>
+          <div class="field"><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" required placeholder="e.g. 07XX XXX XXX"></div>
+          <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com"></div>
+          <div class="field"><label for="service">Service required *</label><select id="service" name="service" required><option value="">Choose a service</option><option>Drama Training</option><option>Music Training</option><option>Videography</option><option>Photography</option><option>Music Production</option><option>Studio Sessions</option><option>Web Design</option><option>Graphic Design</option><option>Logo Design</option><option>Flyer Design</option><option>Event Card Design</option><option>Event Coverage</option><option>Event Planning</option></select></div>
+          <div class="field"><label for="date">Preferred date</label><input id="date" name="date" type="date"></div>
+          <div class="field"><label for="budget">Estimated budget (optional)</label><select id="budget" name="budget"><option value="">Select a range</option><option>Below KSh 5,000</option><option>KSh 5,000 – 10,000</option><option>KSh 10,000 – 25,000</option><option>KSh 25,000 – 50,000</option><option>Above KSh 50,000</option><option>Let's discuss</option></select></div>
+          <div class="field full"><label for="details">Tell us about your project *</label><textarea id="details" name="details" required placeholder="What do you need, where is the project/event, and any other important details?"></textarea></div>
+        </div>
+        <button class="button button-gold submit-button" type="submit">Send booking via WhatsApp ↗</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+      <aside class="booking-info">
+        <div class="section-kicker">YOUR CREATIVE PARTNER</div><h2>Let's make it happen.</h2>
+        <p>Our team will review your enquiry and get in touch to discuss availability, requirements and pricing.</p>
+        <ul><li>Drama Training</li><li>Music Training & Production</li><li>Videography & Photography</li><li>Studio Sessions</li><li>Web & Graphic Design</li><li>Logo, Flyer & Event Card Design</li><li>Event Coverage & Planning</li></ul>
+        <div class="info-highlight"><p><strong>Call / WhatsApp</strong><br><a href="https://wa.me/254707936279">+254 707 936 279</a></p><p><strong>Email</strong><br><a href="mailto:desjrproductions@gmail.com">desjrproductions@gmail.com</a></p><p><strong>CEO</strong><br>De Snaips Junior</p></div>
+      </aside>
+    </section>
+  </main>
+  <footer class="footer"><div class="footer-bottom"><span>© <span id="year"></span> Desjr Productions.</span><span>Creativity • Strategy • Impact</span><a href="../index.html">Back to home ↑</a></div></footer>
+  <script src="../script.js"></script><script src="booking.js"></script>
+</body>
+</html>
